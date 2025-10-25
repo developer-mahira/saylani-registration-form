@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registration Form - SMIT (Saylani)</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+  
+</head>
+<body>
+    
+  <div class="header">
+    <div class="social-icons">
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-youtube"></i>
+    </div>
+    <button class="student-btn">Student Portal</button>
+  </div>
+
+  <div class="container" role="main">
+    <header class="top" aria-labelledby="form-title">
+      <div class="brand">
+        
+        <img src="data:image/webp;base64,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" alt="Saylani Logo" onerror="this.style.display='none'">
+        <div>
+          <div id="form-title" class="title">Registration Form - SMIT</div>
+          <div class="subtitle">Services · Education · Registration</div>
+        </div>
+      </div>
+
+      <!-- Tabs nav -->
+  <nav class="tabs" role="tablist" aria-label="Form sections">
+    <button class="tab-btn active" data-target="form-section" role="tab" aria-selected="true">Registration</button>
+    <button class="tab-btn" data-target="idcard-section" role="tab" aria-selected="false">Download ID Card</button>
+    <button class="tab-btn" data-target="results-section" role="tab" aria-selected="false">Results</button>
+  </nav>
+
+    </header>
+
+    <main class="form-wrap">
+      <form id="regForm" class="grid" autocomplete="off" novalidate>
+        <!-- left column -->
+        <div class="field">
+          <label for="country">Select country</label>
+          <select id="country" name="country" required>
+            <option value="">Select country</option>
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>United Arab Emirates</option>
+            <option>United Kingdom</option>
+            <option>United States</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="classPref">Select class preference</label>
+          <select id="classPref" name="classPref" required>
+            <option value="">Select class preference</option>
+            <option>Weekend (Sat-Sun)</option>
+            <option>Weekday (Mon-Fri)</option>
+            <option>Evening</option>
+            <option>Online</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="gender">Select gender</label>
+          <select id="gender" name="gender" required>
+            <option value="">Select gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="city">Select city</label>
+          <select id="city" name="city" required>
+            <option value="">Select city</option>
+            <option>Karachi</option>
+            <option>Lahore</option>
+            <option>Islamabad</option>
+            <option>Hyderabad</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="course">Select course or event</label>
+          <select id="course" name="course" required>
+            <option value="">Select course or event</option>
+            <option>Web Development</option>
+            <option>Data Science</option>
+            <option>Mobile App Development</option>
+            <option>Graphic Design</option>
+            <option>Cyber Security</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="Full name" required />
+        </div>
+
+        <div class="field">
+          <label for="fatherName">Father name</label>
+          <input id="fatherName" name="fatherName" type="text" placeholder="Father name" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Email" required />
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="Phone" required />
+        </div>
+
+        <div class="field">
+          <label for="cnic">CNIC</label>
+          <input id="cnic" name="cnic" type="text" placeholder="xxxxx-xxxxxxx-x or 13 digits" required />
+        </div>
+
+        <div class="field">
+          <label for="dob">Date of birth</label>
+          <input id="dob" name="dob" type="date" required />
+        </div>
+
+        <div class="field">
+          <label for="fcnic">Father's CNIC (optional)</label>
+          <input id="fcnic" name="fcnic" type="text" placeholder="Father's CNIC (optional)" />
+        </div>
+
+        <div class="field">
+          <label for="computerSkill">Select your computer proficiency</label>
+          <select id="computerSkill" name="computerSkill" required>
+            <option value="">Select your computer proficiency</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+            <option>No Experience</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="laptop">Do you have a Laptop?</label>
+          <select id="laptop" name="laptop" required>
+            <option value="">Do you have a Laptop?</option>
+            <option>Yes</option>
+            <option>No</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="qualification">Last qualification</label>
+          <input id="qualification" name="qualification" type="text" placeholder="Last qualification" />
+        </div>
+
+        <div class="field full">
+          <label for="address">Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="Address"></textarea>
+        </div>
+
+        <div class="field">
+          <label>Picture</label>
+          <div class="upload-box">
+            <div class="thumb" id="thumb">+ Upload</div>
+            <div style="flex:1;">
+              <input id="photo" type="file" accept=".jpg,.jpeg,.png" />
+              <div class="upload-meta notes">With white or blue background<br/>File size must be less than 1MB<br/>File type: jpg, jpeg, png</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>&nbsp;</label>
+          
+          <div class="notes">Upload your recent passport size picture. Your face should be visible without glasses.</div>
+        </div>
+
+        <div class="field full rules">
+          <ol>
+            <li>I hereby declare that the data and facts mentioned herein are true and correct to the best of my knowledge. I will abide by the established and future regulations and policies of SWIT.</li>
+            <li>I hereby accept the responsibilities of good conduct and guarantee that I will not be involved in any other activity, political or ethical, but learning during my stay in the program.</li>
+            <li>Defiance will render my admission canceled at any point in time.</li>
+            <li>Upon completion of the course, I will complete the required project by SWIT.</li>
+            <li>It's mandatory for female students to wear abaya/hijab in the class.</li>
+          </ol>
+        </div>
+
+        <div class="field full">
+          <label>Verification</label>
+          <div class="captcha" aria-hidden="true">
+            <div class="box" id="captchaBox" role="checkbox" aria-checked="false" tabindex="0"></div>
+            <div style="flex:1">
+              <div style="font-weight:600">I'm not a robot </div>
+              <div style="font-size:12px;color:#6b7280">Real reCAPTCHA requires site key & server verification.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="field full submit-row">
+          <div class="status" id="status"></div>
+          <button type="submit" class="primary" id="submitBtn">SUBMIT</button>
+        </div>
+      </form>
+    </main>
+  </div>
+ 
+    <section id="idcard-section" class="tab-section" role="tabpanel" aria-hidden="true">
+      <h3>Download Your ID Card</h3>
+      <form id="idcardForm" style="margin-top:12px;">
+        <label for="regNumber">Registration Number or CNIC</label>
+        <input id="regNumber" type="text" placeholder="Enter Registration Number" style="width:100%;margin-top:6px;padding:10px;border-radius:8px;border:2px solid #cfe6c8;" />
+        <div style="margin-top:12px;">
+          <button type="submit" class="primary">Download ID Card</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Results section -->
+    <section id="results-section" class="tab-section" role="tabpanel" aria-hidden="true">
+      <h3>Check Your Result</h3>
+      <form id="resultForm" style="margin-top:12px;">
+        <label for="rollNumber">Roll Number or CNIC</label>
+        <input id="rollNumber" type="text" placeholder="Enter Roll Number" style="width:100%;margin-top:6px;padding:10px;border-radius:8px;border:2px solid #cfe6c8;" />
+        <div style="margin-top:12px;">
+          <button type="submit" class="primary">View Result</button>
+        </div>
+      </form>
+    </section>
+
+
+    <script type="module" src="script.js"></script>
+
+  
+</body>
+</html>
